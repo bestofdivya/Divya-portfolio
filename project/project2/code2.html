@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: rgb(45, 41, 41);
+            color: white;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .box {
+
+            background: #202020;
+            padding: 30px;
+            border-radius: 12px;
+            width: 350px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            font-size: 28px;
+            text-shadow: 0 0 5px white;
+            border-bottom: 2px solid;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: none;
+            background: #ffffff;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.2S;
+        }
+
+        button:hover {
+            background: rgb(200, 200, 200);
+        }
+
+        ul{
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+        li{
+            background:#333;
+            margin: 6px 0;
+            padding: 10px;
+            border-radius: 6px;
+            font-size: 17px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h2>To Do Application</h2>
+        
+        <input type="text" class="input" placeholder="Type Here..." id="inputdata">
+        <button id="subbtn">Add Task</button>
+        <ul id="list"></ul>
+        <button id="remove">Clear All</button>
+    </div>
+    <script>
+        let input = document.querySelector("#inputdata")
+        let button = document.querySelector("#subbtn")
+        let ul = document.querySelector(" #list")
+
+        function todo() {
+            //  let ul= document.querySelector("#list")
+            ul.innerHTML = " ";
+            let totask = JSON.parse(localStorage.getItem("localStorage")) || []
+
+            totask.forEach((val) => {
+                const list = document.createElement("li")
+                list.textContent = val;
+                ul.appendChild(list)
+            });
+        };
+
+        button.addEventListener("click", () => {
+            let value = input.value.trim()
+            if (value) {
+                let totask = JSON.parse(localStorage.getItem("localStorage")) || []
+                totask.push(value);
+                localStorage.setItem("localStorage", JSON.stringify(totask));
+                input.value = " ";
+                todo();
+            }
+        })
+
+        todo();
+        document.querySelector("#remove").addEventListener("click", () => {
+            localStorage.removeItem("localStorage");
+            todo();
+        })
+    </script>
+</body>
+
+</html>
