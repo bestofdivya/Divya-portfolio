@@ -1,13 +1,15 @@
   /**************************** css start ******************************/
-  :root{--bgcolor:#d0e7f270;
-    --surfacecolor:#046381;
-  --secondcolor:#2A9FC3;
-  --textcolor:#15262E;
-  --basecolor:#fff;
+  :root {
+    --bgcolor: #d0e7f270;
+    --surfacecolor: #046381;
+    --secondcolor: #2A9FC3;
+    --textcolor: #15262E;
+    --basecolor: #fff;
   }
 
   * {
     margin: 0;
+    padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
   }
@@ -16,7 +18,7 @@
     font-family: 'Segoe UI', sans-serif;
     line-height: 1.6;
     color: var(--textcolor);
-    background-color:var(--bgcolor);
+    background-color: var(--bgcolor);
     scroll-behavior: smooth;
 
 
@@ -47,7 +49,7 @@
     left: 0;
     width: 100%;
     color: var(--basecolor);
-    background-color:var(--surfacecolor);
+    background-color: var(--surfacecolor);
     padding: 20px 40px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
     z-index: 100;
@@ -77,7 +79,7 @@
 
   .nav-list ul li a {
     text-decoration: none;
-        color: var(--basecolor);
+    color: var(--basecolor);
     font-weight: 600;
     transition: color 0.3s ease;
   }
@@ -99,7 +101,7 @@
     padding: 12px;
     transition: 0.5s ease-in-out;
   }
-  
+
 
   #sidebar.active {
     left: 0;
@@ -111,7 +113,8 @@
     list-style: none;
 
   }
-  #sidebar ul{
+
+  #sidebar ul {
     padding: 0px;
   }
 
@@ -135,20 +138,23 @@
   }
 
   #sidebar li:hover {
-    background-color:var(--bgcolor);
+    background-color: var(--bgcolor);
   }
- #dropdown{
-  background: transparent;
-  border: none;
-  color: white;
- }
-option{
-  background: var(--bgcolor);
-  color: black;
-}
- #dropdown:focus{
-  outline: none;
- }
+
+  #dropdown {
+    background: transparent;
+    border: none;
+    color: white;
+  }
+
+  option {
+    background: var(--bgcolor);
+    color: black;
+  }
+
+  #dropdown:focus {
+    outline: none;
+  }
 
   /*********************** HERO SECTION ***********************/
   .hero-section {
@@ -160,7 +166,7 @@ option{
     gap: 50px;
     padding: 60px 10%;
     width: 100%;
-    background-color:var(--bgcolor);
+    background-color: var(--bgcolor);
   }
 
   .hero-contant {
@@ -197,7 +203,7 @@ option{
     display: inline-block;
     margin-right: 15px;
     text-decoration: none;
-    background-color:var(--surfacecolor);
+    background-color: var(--surfacecolor);
     color: white;
     padding: 10px 20px;
     border-radius: 25px;
@@ -226,9 +232,10 @@ option{
     margin-bottom: 20px;
     color: var(--textcolor);
   }
-strong{
-  color: var(--surfacecolor);
-}
+
+  strong {
+    color: var(--surfacecolor);
+  }
 
   .about-section p {
     max-width: 800px;
@@ -300,7 +307,7 @@ strong{
   .skill-section {
 
     padding: 0 40px;
-    background-color:var(--bgcolor);
+    background-color: var(--bgcolor);
     display: flex;
     text-align: center;
     flex-direction: column;
@@ -311,7 +318,7 @@ strong{
   .skill-section h2 {
     font-size: 2rem;
     margin-bottom: 20px;
-    color:var(--textcolor);
+    color: var(--textcolor);
   }
 
   .skill-container {
@@ -321,11 +328,13 @@ strong{
     width: 80%;
 
   }
- .skill-container h3{
-  color: var(--textcolor);
- }
+
+  .skill-container h3 {
+    color: var(--textcolor);
+  }
+
   .skill-container div {
-    background-color:var(--surfacecolor);
+    background-color: var(--surfacecolor);
     color: var(--basecolor);
     border-radius: 10px;
     padding: 20px;
@@ -428,7 +437,7 @@ strong{
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 40px 20px;  
+    padding: 40px 20px;
   }
 
   .contact-form form {
@@ -460,24 +469,24 @@ strong{
   }
 
   .contact-form input,
-.contact-form textarea {
-  padding: 1rem;
-  border: 1px solid var(--basecolor);
-  border-radius: 8px;
-  width: 100%;
-  transition: border 0.3s ease, background-color 0.3s ease;
-}
+  .contact-form textarea {
+    padding: 1rem;
+    border: 1px solid var(--basecolor);
+    border-radius: 8px;
+    width: 100%;
+    transition: border 0.3s ease, background-color 0.3s ease;
+  }
 
-.contact-form input:focus,
-.contact-form textarea:focus {
-  border: 1px solid var(--surfacecolor);
-  outline: none;
-}
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    border: 1px solid var(--surfacecolor);
+    outline: none;
+  }
 
 
   .contact-form button {
     padding: 10px;
-    background-color:var(--surfacecolor);
+    background-color: var(--surfacecolor);
     color: var(--basecolor);
     border: none;
     border-radius: 6px;
@@ -491,21 +500,21 @@ strong{
     text-align: center;
     padding: 40px;
     background: var(--surfacecolor);
-    color:var(--basecolor);
+    color: var(--basecolor);
   }
 
   footer a {
     margin: 0 10px;
     color: white;
-text-decoration: none;
+    text-decoration: none;
   }
 
   footer a:hover {
-    color:var(--secondcolor);
+    color: var(--secondcolor);
   }
 
   footer p {
     font-weight: 800;
     margin: 8px;
-  
+
   }
