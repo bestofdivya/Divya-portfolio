@@ -19,6 +19,7 @@
     line-height: 1.6;
     color: var(--textcolor);
     background-color: var(--bgcolor);
+    /* background: linear-gradient(130deg, var(--bgcolor), var(--surfacecolor)); */
     scroll-behavior: smooth;
 
 
@@ -166,7 +167,7 @@
     gap: 50px;
     padding: 60px 10%;
     width: 100%;
-    background-color: var(--bgcolor);
+    /* background-color: var(--bgcolor); */
   }
 
   .hero-contant {
