@@ -7,7 +7,13 @@
   <title>Divya Portfolio</title>
   <link rel="stylesheet" href="index.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-
+<style>
+/* .hero-section{
+background-image: url(image/computer-8779040_1280.jpg);
+background-size: cover;
+background-attachment: fixed;
+} */
+</style>
 </head>
 
 <body>
@@ -15,25 +21,25 @@
   <header class="header">
     <!-- Navigation Bar-->
     <nav id="navbar">
-
+      
       <div class="menubtn">
         <div class="logo">Divya Joshi</div>
       </div>
-
+      
       <div class="nav-list">
         <ul>
           <li><a href="#hero-section">Home</a></li>
           <li><a href="#about-section">About</a> </li>
           <li><a href="#my-project">Project</a></li>
           <li><a href="#contact-form">Contact Me</a></li>
-
+          
         </ul>
       </div>
-
-      <i class="fa-solid fa-bars" onclick="topbar()"></i>
+      
+      <i class="fa-solid fa-bars" id="top" onclick="topbar()"></i>
     </nav>
-
-
+    
+    
     <!-- **************sidebar******************* -->
     <nav id="sidebar">
       <div class="sidehead">
@@ -41,23 +47,23 @@
         <i class="fa-solid fa-x" onclick="topbar()"></i>
       </div>
       <hr>
-
+      
       <ul>
         <li><a href="#hero-section">Home</a></li>
         <li><a href="#about-section">About</a> </li>
         <li><select id="dropdown">
-            <option>Project</option>
-            <option><a href="">Project1</a></option>
-            <option><a href="#project2">Project2</a></option>
-            <option><a href="">Project3</a></option>
-          </select></li>
+          <option>Project</option>
+          <option><a href="">Project1</a></option>
+          <option><a href="#project2">Project2</a></option>
+          <option><a href="">Project3</a></option>
+        </select></li>
         <li><a href="#contact-form">Contact Me</a></li>
       </ul>
     </nav>
-
-
+    
+    
   </header>
-
+  
   <!--Hero Section-->
   <!-- *hero-section, hero-contant, resume-btn and image* -->
   <main>

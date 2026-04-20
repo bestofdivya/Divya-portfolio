@@ -169,10 +169,7 @@
     width: 100%;
     /* background-color: var(--bgcolor); */
   }
-
-  .hero-contant {
-    /* border: solid red; */
-  }
+#top{ display: none; }
 
   .hero-image {
     /* border: solid green;/ */
@@ -285,13 +282,14 @@
       font-size: 22px;
     }
 
+    #top {display: block;}
 
     .hero-contant h3 {
       font-size: 14px;
 
-      i[onclick="topbar()"] {
+      /* i[onclick="topbar()"] {
         display: block;
-      }
+      } */
     }
 
     .project-container {
